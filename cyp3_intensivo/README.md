@@ -6,6 +6,10 @@ Cuadernos de práctica del C&P 3 intensivo de Samsung Innovation Campus 2026 (ON
 |---|---|
 | Clase 2 · Intro a Python práctica | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidlealo/curso_abierto_sic_2026/blob/main/cyp3_intensivo/clase2_intro_python.ipynb) |
 | Clase 3 · Pandas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidlealo/curso_abierto_sic_2026/blob/main/cyp3_intensivo/clase3_pandas.ipynb) |
+| Clase 1 y 4 · Algoritmos (repaso y práctica) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidlealo/curso_abierto_sic_2026/blob/main/cyp3_intensivo/clase4_algoritmos.ipynb) |
+| Clase 5 · IA generativa y prompt engineering | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidlealo/curso_abierto_sic_2026/blob/main/cyp3_intensivo/clase5_ia_generativa.ipynb) |
+| Clase 6 · Apps con Gradio y Streamlit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidlealo/curso_abierto_sic_2026/blob/main/cyp3_intensivo/clase6_apps.ipynb) |
+| Clase 7 · Proyecto final (plantilla guiada) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidlealo/curso_abierto_sic_2026/blob/main/cyp3_intensivo/clase7_proyecto_final.ipynb) |
 
 Al abrir en Colab: **Archivo → Guardar una copia en Drive** antes de empezar.
 
